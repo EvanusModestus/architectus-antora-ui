@@ -1,0 +1,11 @@
+{
+  "extends": "stylelint-config-standard",
+  "rules": {
+    "comment-empty-line-before": null,
+    "no-descending-specificity": null,
+    "color-hex-case": null,
+    "color-hex-length": null,
+    "function-comma-space-after": null,
+    "selector-list-comma-newline-after": null
+  }
+}

@@ -1,0 +1,12 @@
+    <script>
+    // Early theme detection to prevent FOUC
+    (function() {
+      function getCookie(name) {
+        var match = document.cookie.match(new RegExp('(^| )' + name + '=([^;]+)'));
+        return match ? match[2] : null;
+      }
+      var t = getCookie('antora-theme') || 'dark';
+      document.documentElement.setAttribute('data-theme', t);
+    })();
+    </script>
+    <link rel="stylesheet" href="{{{uiRootPath}}}/css/site.css">

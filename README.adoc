@@ -1,0 +1,160 @@
+= Architectus Digitalis Antora UI Bundle
+:url-project: https://github.com/EvanusModestus/architectus-antora-ui
+:url-docs: https://docs.architectusdigitalis.dev
+
+Custom Antora UI bundle for Architectus Digitalis enterprise documentation.
+
+== Features
+
+=== Multi-Theme Support
+
+Three professionally designed themes with cookie persistence:
+
+* *Dark* (default) - Medical blue accent on dark background
+* *Catppuccin Mocha* - Pastel colors from the Catppuccin palette
+* *Light* - Clean light theme with bold accents
+
+=== Focus Mode
+
+Distraction-free reading mode that hides navigation:
+
+* Press *F* to toggle focus mode
+* Press *Esc* to exit focus mode
+* Persisted via cookie
+
+=== Premium Styling
+
+* Gold gradient sidebars with glow effects
+* Executive summary tables with Excel-like grid borders
+* Code blocks with language badges and copy buttons
+* Professional glassmorphism toggle buttons
+* Smooth transitions and hover effects
+
+== Usage
+
+=== In Antora Playbook
+
+Reference the built bundle in your `antora-playbook.yml`:
+
+[source,yaml]
+----
+ui:
+  bundle:
+    url: /path/to/architectus-antora-ui/build/ui-bundle.zip
+    snapshot: true
+----
+
+Or after publishing to a URL:
+
+[source,yaml]
+----
+ui:
+  bundle:
+    url: https://github.com/EvanusModestus/architectus-antora-ui/releases/latest/download/ui-bundle.zip
+    snapshot: true
+----
+
+=== Building the Bundle
+
+[source,bash]
+----
+# Install dependencies
+npm install
+
+# Build the bundle
+npm run build
+
+# Output: build/ui-bundle.zip
+----
+
+=== Development
+
+[source,bash]
+----
+# Preview with live reload
+npm run preview
+
+# Lint CSS and JS
+npm run lint
+----
+
+== File Structure
+
+[source]
+----
+src/
+├── css/
+│   ├── site.css           # Main CSS (imports all others)
+│   └── architectus-theme.css    # Custom theme (dark, catppuccin, light)
+├── js/
+│   └── vendor/
+│       └── architectus-ui.js    # Theme toggle, focus mode, code enhancements
+├── partials/
+│   ├── head-styles.hbs    # Early theme detection (FOUC prevention)
+│   └── footer-scripts.hbs # Load architectus-ui.js
+└── layouts/
+    └── default.hbs        # Page layout
+----
+
+== Customization
+
+=== Adding a New Theme
+
+1. Add theme variables in `src/css/architectus-theme.css`:
++
+[source,css]
+----
+[data-theme="mytheme"] {
+  --bg-primary: #...;
+  --accent-primary: #...;
+}
+----
+
+2. Add theme icon and label in `src/js/vendor/architectus-ui.js`:
++
+[source,javascript]
+----
+var themes = ['dark', 'catppuccin', 'light', 'mytheme']
+var themeIcons = {
+  // ...
+  'mytheme': '<svg>...</svg>'
+}
+var themeLabels = {
+  // ...
+  'mytheme': 'My Theme'
+}
+----
+
+3. Rebuild: `npm run build`
+
+=== Custom CSS
+
+Add custom styles to `src/css/architectus-theme.css` and rebuild.
+
+== Integration with architectus-* Repos
+
+All architectus-* documentation repos can use this bundle by referencing it in their playbook:
+
+* architectus-docs (aggregator)
+* architectus-infra-ops
+* architectus-ise-linux
+* architectus-ise-ops
+* architectus-netapi-docs
+* architectus-secrets-ops
+* architectus-identity-ops
+* architectus-python
+* etc.
+
+When the bundle is updated, rebuild and all sites get the changes on their next build.
+
+== Mirrors
+
+* GitHub: https://github.com/EvanusModestus/architectus-antora-ui
+* GitLab: https://gitlab.com/EvanusModestus/architectus-antora-ui
+* Gitea: https://git.architectusdigitalis.dev/evan/architectus-antora-ui
+
+== License
+
+MPL-2.0 (inherited from antora-ui-default)
+
+Based on https://gitlab.com/antora/antora-ui-default[Antora Default UI] by OpenDevise Inc.

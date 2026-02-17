@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Domus Digitalis UI Bundle</title>
+  <style>
+    :root {
+      --bg-primary: #0d1117;
+      --bg-secondary: #161b22;
+      --text-primary: #e6edf3;
+      --text-secondary: #8b949e;
+      --accent-primary: #58a6ff;
+      --accent-gold: #d4af37;
+      --border-color: #30363d;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+      background: var(--bg-primary);
+      color: var(--text-primary);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .container {
+      max-width: 600px;
+      padding: 2rem;
+      text-align: center;
+    }
+    h1 {
+      font-size: 2rem;
+      margin-bottom: 0.5rem;
+      background: linear-gradient(135deg, var(--accent-gold) 0%, #f5d67a 50%, var(--accent-gold) 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    .subtitle {
+      color: var(--text-secondary);
+      margin-bottom: 2rem;
+    }
+    .card {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border-color);
+      border-radius: 8px;
+      padding: 1.5rem;
+      margin-bottom: 1rem;
+    }
+    .bundle-url {
+      font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
+      font-size: 0.875rem;
+      background: var(--bg-primary);
+      border: 1px solid var(--border-color);
+      border-radius: 4px;
+      padding: 0.75rem 1rem;
+      word-break: break-all;
+      color: var(--accent-primary);
+    }
+    .button {
+      display: inline-block;
+      background: var(--accent-primary);
+      color: var(--bg-primary);
+      padding: 0.75rem 1.5rem;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: 600;
+      margin-top: 1rem;
+      transition: opacity 0.2s;
+    }
+    .button:hover { opacity: 0.9; }
+    .usage {
+      text-align: left;
+      margin-top: 2rem;
+    }
+    .usage h3 {
+      font-size: 1rem;
+      margin-bottom: 0.75rem;
+      color: var(--accent-gold);
+    }
+    pre {
+      background: var(--bg-primary);
+      border: 1px solid var(--border-color);
+      border-radius: 4px;
+      padding: 1rem;
+      overflow-x: auto;
+      font-size: 0.8rem;
+      color: var(--text-secondary);
+    }
+    .footer {
+      margin-top: 2rem;
+      color: var(--text-secondary);
+      font-size: 0.875rem;
+    }
+    .footer a {
+      color: var(--accent-primary);
+      text-decoration: none;
+    }
+    .footer a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Domus Digitalis</h1>
+    <p class="subtitle">Enterprise Antora UI Bundle</p>
+
+    <div class="card">
+      <p style="margin-bottom: 0.75rem; color: var(--text-secondary);">Bundle URL</p>
+      <div class="bundle-url">https://ui.domusdigitalis.dev/ui-bundle.zip</div>
+      <a href="/ui-bundle.zip" class="button">Download Bundle</a>
+    </div>
+
+    <div class="card usage">
+      <h3>Usage in antora-playbook.yml</h3>
+      <pre>ui:
+  bundle:
+    url: https://ui.domusdigitalis.dev/ui-bundle.zip
+    snapshot: true</pre>
+    </div>
+
+    <div class="footer">
+      <p>Domus Digitalis Enterprise</p>
+    </div>
+  </div>
+</body>
+</html>
