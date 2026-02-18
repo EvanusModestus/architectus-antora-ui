@@ -1,4 +1,4 @@
-{{!-- Domus Digitalis Documentation Hub - Custom Header --}}
+{{!-- Architectus Documentation Hub - Custom Header --}}
 <header class="header">
   <nav class="navbar">
     <div class="navbar-brand">
@@ -18,95 +18,40 @@
         </div>
       </div>
       <div class="navbar-end">
+        {{!-- Technology --}}
         <div class="navbar-item has-dropdown is-hoverable">
-          <a class="navbar-link">Components</a>
+          <a class="navbar-link">Technology</a>
           <div class="navbar-dropdown">
-            <a class="navbar-item" href="{{or siteRootPath '/'}}/infra-ops/2026/index.html">Infrastructure Ops</a>
-            <a class="navbar-item" href="{{or siteRootPath '/'}}/ise-ops/2026/index.html">ISE Operations</a>
-            <a class="navbar-item" href="{{or siteRootPath '/'}}/ise-linux/2026/index.html">ISE Linux 802.1X</a>
-            <a class="navbar-item" href="{{or siteRootPath '/'}}/ise-windows/2026/index.html">ISE Windows 802.1X</a>
-            <a class="navbar-item" href="{{or siteRootPath '/'}}/identity-ops/2026/index.html">Identity & SSO</a>
-            <a class="navbar-item" href="{{or siteRootPath '/'}}/linux-ops/2026/index.html">Linux Operations</a>
-            <a class="navbar-item" href="{{or siteRootPath '/'}}/python-ops/1.0/index.html">Python Operations</a>
-            <a class="navbar-item" href="{{or siteRootPath '/'}}/netapi/2026/index.html">netapi CLI</a>
-            <a class="navbar-item" href="{{or siteRootPath '/'}}/secrets-infrastructure/2026/index.html">Secrets Infrastructure</a>
+            <a class="navbar-item" href="{{or siteRootPath '/'}}/linux/2026/index.html">Linux</a>
+            <a class="navbar-item" href="{{or siteRootPath '/'}}/windows/2026/index.html">Windows</a>
+            <a class="navbar-item" href="{{or siteRootPath '/'}}/networking/2026/index.html">Networking</a>
+            <a class="navbar-item" href="{{or siteRootPath '/'}}/security/2026/index.html">Security</a>
+            <a class="navbar-item" href="{{or siteRootPath '/'}}/automation/2026/index.html">Automation</a>
+            <a class="navbar-item" href="{{or siteRootPath '/'}}/cloud/2026/index.html">Cloud</a>
           </div>
         </div>
+        {{!-- Humanities --}}
         <div class="navbar-item has-dropdown is-hoverable">
-          <a class="navbar-link">Runbooks</a>
+          <a class="navbar-link">Humanities</a>
           <div class="navbar-dropdown">
-            {{!-- PKI & Certificates --}}
-            <span class="navbar-item has-text-weight-bold is-size-7" style="color: var(--accent-primary);">PKI & Certificates</span>
-            <a class="navbar-item" href="{{or siteRootPath '/'}}/infra-ops/2026/runbooks/pki-strategy.html">PKI Strategy</a>
-            <a class="navbar-item" href="{{or siteRootPath '/'}}/infra-ops/2026/runbooks/domus-pki-ceremony.html">DOMUS PKI Ceremony</a>
-            <a class="navbar-item" href="{{or siteRootPath '/'}}/infra-ops/2026/runbooks/vault-pki-cert-issuance.html">Vault PKI Cert Issuance</a>
-            <a class="navbar-item" href="{{or siteRootPath '/'}}/infra-ops/2026/runbooks/vault-pki-quick-reference.html">Vault PKI Quick Reference</a>
-            <a class="navbar-item" href="{{or siteRootPath '/'}}/infra-ops/2026/runbooks/vault-pki-verification.html">Vault PKI Verification</a>
-            <a class="navbar-item" href="{{or siteRootPath '/'}}/infra-ops/2026/runbooks/vault-cert-deployment.html">Vault Cert Deployment</a>
-            <a class="navbar-item" href="{{or siteRootPath '/'}}/infra-ops/2026/runbooks/ise-certificate-troubleshooting.html">ISE Certificate Troubleshooting</a>
-            <a class="navbar-item" href="{{or siteRootPath '/'}}/infra-ops/2026/runbooks/byod-certificate-management.html">BYOD Certificate Management</a>
-            <hr class="navbar-divider">
-            {{!-- Infrastructure --}}
-            <span class="navbar-item has-text-weight-bold is-size-7" style="color: var(--accent-primary);">Infrastructure</span>
-            <a class="navbar-item" href="{{or siteRootPath '/'}}/infra-ops/2026/runbooks/windows-dc-core.html">Windows Server 2025 Core DC</a>
-            <a class="navbar-item" href="{{or siteRootPath '/'}}/infra-ops/2026/runbooks/windows-dc02-ws2025.html">Windows DC02 (WS2025)</a>
-            <a class="navbar-item" href="{{or siteRootPath '/'}}/infra-ops/2026/runbooks/ise-34-deployment.html">ISE 3.4 Deployment</a>
-            <a class="navbar-item" href="{{or siteRootPath '/'}}/infra-ops/2026/runbooks/802.1x-troubleshooting.html">802.1X Troubleshooting</a>
-            <a class="navbar-item" href="{{or siteRootPath '/'}}/infra-ops/2026/runbooks/ipsk-failover.html">iPSK Failover</a>
-            <hr class="navbar-divider">
-            {{!-- Backup & Recovery --}}
-            <span class="navbar-item has-text-weight-bold is-size-7" style="color: var(--accent-primary);">Backup & Recovery</span>
-            <a class="navbar-item" href="{{or siteRootPath '/'}}/infra-ops/2026/runbooks/backup-strategy.html">Backup Strategy (3-2-1)</a>
-            <a class="navbar-item" href="{{or siteRootPath '/'}}/infra-ops/2026/runbooks/backup-all-infrastructure.html">Backup All Infrastructure</a>
-            <a class="navbar-item" href="{{or siteRootPath '/'}}/infra-ops/2026/runbooks/disaster-recovery.html">Disaster Recovery</a>
-            <hr class="navbar-divider">
-            {{!-- Documentation --}}
-            <span class="navbar-item has-text-weight-bold is-size-7" style="color: var(--accent-primary);">Documentation</span>
-            <a class="navbar-item" href="{{or siteRootPath '/'}}/infra-ops/2026/runbooks/antora-ui-architecture.html">Antora UI Architecture</a>
-            <a class="navbar-item" href="{{or siteRootPath '/'}}/infra-ops/2026/runbooks/antora-ui-quick-reference.html">Antora UI Quick Reference</a>
-            <a class="navbar-item" href="{{or siteRootPath '/'}}/infra-ops/2026/runbooks/cloudflare-access-antora.html">Cloudflare Access + Antora</a>
-            <a class="navbar-item" href="{{or siteRootPath '/'}}/infra-ops/2026/runbooks/documentation-hub-setup.html">Documentation Hub Setup</a>
-            <hr class="navbar-divider">
-            {{!-- Security --}}
-            <span class="navbar-item has-text-weight-bold is-size-7" style="color: var(--accent-primary);">Security</span>
-            <a class="navbar-item" href="{{or siteRootPath '/'}}/infra-ops/2026/runbooks/yubikey-ssh-validation.html">YubiKey SSH Validation</a>
+            <a class="navbar-item" href="{{or siteRootPath '/'}}/literature/2026/index.html">Literature</a>
+            <a class="navbar-item" href="{{or siteRootPath '/'}}/languages/2026/index.html">Languages</a>
+            <a class="navbar-item" href="{{or siteRootPath '/'}}/philosophy/2026/index.html">Philosophy</a>
+            <a class="navbar-item" href="{{or siteRootPath '/'}}/music/2026/index.html">Music</a>
+            <a class="navbar-item" href="{{or siteRootPath '/'}}/mathematics/2026/index.html">Mathematics</a>
           </div>
         </div>
+        {{!-- Exploration --}}
         <div class="navbar-item has-dropdown is-hoverable">
-          <a class="navbar-link">Tools</a>
+          <a class="navbar-link">Exploration</a>
           <div class="navbar-dropdown">
-            {{!-- Core Tools --}}
-            <span class="navbar-item has-text-weight-bold is-size-7" style="color: var(--accent-primary);">Core Tools</span>
-            <a class="navbar-item" href="{{or siteRootPath '/'}}/secrets-infrastructure/2026/dsec.html">dsec - Domain Secrets</a>
-            <a class="navbar-item" href="{{or siteRootPath '/'}}/netapi/2026/index.html">netapi - Network Automation</a>
-            <hr class="navbar-divider">
-            {{!-- netapi CLI Commands --}}
-            <span class="navbar-item has-text-weight-bold is-size-7" style="color: var(--accent-primary);">netapi Commands</span>
-            <a class="navbar-item" href="{{or siteRootPath '/'}}/netapi/2026/cli/ise-commands.html">ISE Commands</a>
-            <a class="navbar-item" href="{{or siteRootPath '/'}}/netapi/2026/cli/pfsense-commands.html">pfSense Commands</a>
-            <a class="navbar-item" href="{{or siteRootPath '/'}}/netapi/2026/cli/wlc-commands.html">WLC Commands</a>
-            <a class="navbar-item" href="{{or siteRootPath '/'}}/netapi/2026/cli/cloudflare-commands.html">Cloudflare Commands</a>
-            <a class="navbar-item" href="{{or siteRootPath '/'}}/netapi/2026/cli/vault-commands.html">Vault Commands</a>
-            <a class="navbar-item" href="{{or siteRootPath '/'}}/netapi/2026/cli/keycloak-commands.html">Keycloak Commands</a>
-            <a class="navbar-item" href="{{or siteRootPath '/'}}/netapi/2026/cli/kvm-commands.html">KVM Commands</a>
-            <a class="navbar-item" href="{{or siteRootPath '/'}}/netapi/2026/cli/synology-commands.html">Synology Commands</a>
-            <a class="navbar-item" href="{{or siteRootPath '/'}}/netapi/2026/cli/ios-commands.html">IOS Commands</a>
-            <hr class="navbar-divider">
-            {{!-- Data Tools --}}
-            <span class="navbar-item has-text-weight-bold is-size-7" style="color: var(--accent-primary);">Data Tools</span>
-            <a class="navbar-item" href="{{or siteRootPath '/'}}/infra-ops/2026/tools/dataconnect-queries.html">DataConnect Queries</a>
-            <a class="navbar-item" href="{{or siteRootPath '/'}}/netapi/2026/cli/docs-scraper.html">Docs Scraper</a>
+            <a class="navbar-item" href="{{or siteRootPath '/'}}/radio/2026/index.html">Amateur Radio</a>
+            <a class="navbar-item" href="{{or siteRootPath '/'}}/navigation/2026/index.html">Navigation</a>
           </div>
         </div>
-        <div class="navbar-item has-dropdown is-hoverable">
-          <a class="navbar-link">Linux</a>
-          <div class="navbar-dropdown">
-            <a class="navbar-item" href="{{or siteRootPath '/'}}/linux-ops/2026/distros/arch/index.html">Arch Linux</a>
-            <a class="navbar-item" href="{{or siteRootPath '/'}}/linux-ops/2026/distros/rhel/index.html">RHEL/Rocky/Alma</a>
-            <a class="navbar-item" href="{{or siteRootPath '/'}}/linux-ops/2026/distros/debian/index.html">Debian/Ubuntu</a>
-          </div>
-        </div>
-        <a class="navbar-item" href="https://github.com/EvanusModestus" target="_blank" rel="noopener">GitHub</a>
+        {{!-- About --}}
+        <a class="navbar-item" href="{{or siteRootPath '/'}}/home/2026/about.html">About</a>
+        <a class="navbar-item" href="https://gitlab.com/EvanusModestus" target="_blank" rel="noopener">GitLab</a>
       </div>
     </div>
   </nav>
